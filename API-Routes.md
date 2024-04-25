@@ -254,7 +254,7 @@ Returns all the Restaurants.
       "Restaurants": [
         {
           "id": 1,
-          "restaurant_type": "Dine-in",
+          "restaurantType": "Dine-in",
           "ownerId": 1,
           "address": "123 Disney Lane",
           "city": "San Francisco",
@@ -266,15 +266,15 @@ Returns all the Restaurants.
           "description": "Place where one can have wonderful food",
           "cuisines": "Italian, Mexican",
           "location_map_url": "image url",
-          "day_closed": "Sunday",
-          "hours_of_operation": "Mon–Thu 6:00 pm–12:00 am Fri, Sat 6:00 pm–1:00 am", 
-          "avg_meal_price": "$30 and under",
-          "parking_availability": "Yes",
-          "payment_option": " AMEX, Discover, Mastercard, Visa",
-          "dress_code": "Business Casual",
-          "executive_chef": "Megan Lisle",
-          "menu_url": "image url",
-          "avg_rating": 4.5,
+          "dayClosed": "Sunday",
+          "hoursOfOperation": "Mon–Thu 6:00 pm–12:00 am Fri, Sat 6:00 pm–1:00 am", 
+          "avgMealPrice": "$30 and under",
+          "parkingAvailability": "Yes",
+          "paymentOption": " AMEX, Discover, Mastercard, Visa",
+          "dressCode": "Business Casual",
+          "executiveChef": "Megan Lisle",
+          "menuUrl": "image url",
+          "avgRating": 4.5,
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36"
         }
@@ -304,7 +304,7 @@ Returns all the restaurants owned (created) by the current user.
       "Restaurants": [
         {
           "id": 1,
-          "restaurant_type": "Dine-in",
+          "restaurantType": "Dine-in",
           "ownerId": 1,
           "address": "123 Disney Lane",
           "city": "San Francisco",
@@ -315,16 +315,16 @@ Returns all the restaurants owned (created) by the current user.
           "name": "Delish Eatery",
           "description": "Place where one can have wonderful food",
           "cuisines": "Italian, Mexican",
-          "location_map_url": "image url",
-          "day_closed": "Sunday",
-          "hours_of_operation": "Mon–Thu 6:00 pm–12:00 am Fri, Sat 6:00 pm–1:00 am", 
-          "avg_meal_price": "$30 and under",
-          "parking_availability": "Yes",
-          "payment_option": " AMEX, Discover, Mastercard, Visa",
-          "dress_code": "Business Casual",
-          "executive_chef": "Megan Lisle",
-          "menu_url": "image url",
-          "avg_rating": 4.5,
+          "locationMapUrl": "image url",
+          "dayClosed": "Sunday",
+          "hoursOfOperation": "Mon–Thu 6:00 pm–12:00 am Fri, Sat 6:00 pm–1:00 am", 
+          "avgMealPrice": "$30 and under",
+          "parkingAvailability": "Yes",
+          "paymentOption": " AMEX, Discover, Mastercard, Visa",
+          "dressCode": "Business Casual",
+          "executiveChef": "Megan Lisle",
+          "menuUrl": "image url",
+          "avgRating": 4.5,
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36"
         }
@@ -351,7 +351,7 @@ Returns the details of a restaurant specified by its id.
     ```json
     {
           "id": 1,
-          "restaurant_type": "Dine-in",
+          "restaurantType": "Dine-in",
           "ownerId": 1,
           "address": "123 Disney Lane",
           "city": "San Francisco",
@@ -362,16 +362,16 @@ Returns the details of a restaurant specified by its id.
           "name": "Delish Eatery",
           "description": "Place where one can have wonderful food",
           "cuisines": "Italian, Mexican",
-          "location_map_url": "image url",
-          "day_closed": "Sunday",
-          "hours_of_operation": "Mon–Thu 6:00 pm–12:00 am Fri, Sat 6:00 pm–1:00 am", 
-          "avg_meal_price": "$30 and under",
-          "parking_availability": "Yes",
-          "payment_option": " AMEX, Discover, Mastercard, Visa",
-          "dress_code": "Business Casual",
-          "executive_chef": "Megan Lisle",
-          "menu_url": "image url",
-          "avg_rating": 4.5,
+          "locationMapUrl": "image url",
+          "dayClosed": "Sunday",
+          "hoursOfOperation": "Mon–Thu 6:00 pm–12:00 am Fri, Sat 6:00 pm–1:00 am", 
+          "avgMealPrice": "$30 and under",
+          "parkingAvailability": "Yes",
+          "paymentOption": " AMEX, Discover, Mastercard, Visa",
+          "dressCode": "Business Casual",
+          "executiveChef": "Megan Lisle",
+          "menuUrl": "image url",
+          "avgRating": 4.5,
       "RestaurantImages": [
         {
           "id": 1,
@@ -381,20 +381,13 @@ Returns the details of a restaurant specified by its id.
           "id": 2,
           "url": "image url",
         }
-      ],
-      "RestaurantMenu": [
-       {
-        "id": 1,
-        "restaurantId": 1,
-        "dish_category": "Snacks",
-        "dish_name": "Salsa with Tortillas",
-        "dish_ingredients": "Tomatoes, pepper, garlic, onion, pine nuts, whole grain tortillas",
-        "dish_price" : 5.0,
-        "dish_calories": 150,
-        "dish_allergies": "nuts"
-      }
      ],
-     "RestaurantHolidays": [
+     "Owner": {
+        "id": 1,
+        "firstName": "Fake2",
+        "lastName": "User2"
+    },
+     "Holidays": [
       {
        "id": 1,
        "restaurantId": 1,
@@ -405,6 +398,26 @@ Returns the details of a restaurant specified by its id.
        "restaurantId": 1,
        "occasion": "Christmas"
        },
+     ],
+    "MenuDishes": [
+     {
+            "id": 1,
+            "dishCategory": "DIPS & MEZES",
+            "dishName": "HUMMUS",
+            "dishIngredients": "toasted garbanzo beans, tahini, garlic, cumin & sumac",
+            "dishPrice": 10,
+            "dishCalories": 50,
+            "dishAllergies": "nuts"
+        },
+        {
+            "id": 2,
+            "dishCategory": "DIPS & MEZES",
+            "dishName": "SMOKED EGGPLANT WITH GARLIC YOGHURT",
+            "dishIngredients": "smoky roasted eggplant, labne, garlic, parsley flakes, sumac",
+            "dishPrice": 10,
+            "dishCalories": 80,
+            "dishAllergies": "nuts"
+        }
      ]
     }
     ```
@@ -447,15 +460,15 @@ Creates and returns a new restaurant.
       "name": "Delish Eatery",
       "description": "Place where one can have wonderful food",
       "cuisines": "Italian, Mexican",
-      "location_map_url": "image url",
-      "day_closed": "Sunday",
-      "hours_of_operation": "Mon–Thu 6:00 pm–12:00 am Fri, Sat 6:00 pm–1:00 am", 
-      "avg_meal_price": "$30 and under",
-      "parking_availability": "Yes",
-      "payment_option": " AMEX, Discover, Mastercard, Visa",
-      "dress_code": "Business Casual",
-      "executive_chef": "Megan Lisle",
-      "menu_url": "image url",
+      "locationMapUrl": "image url",
+      "dayClosed": "Sunday",
+      "hoursOfOperation": "Mon–Thu 6:00 pm–12:00 am Fri, Sat 6:00 pm–1:00 am", 
+      "avgMealPrice": "$30 and under",
+      "parkingAvailability": "Yes",
+      "paymentOption": " AMEX, Discover, Mastercard, Visa",
+      "dressCode": "Business Casual",
+      "executiveChef": "Megan Lisle",
+      "menuUrl": "image url",
     }
     ```
 
@@ -479,15 +492,15 @@ Creates and returns a new restaurant.
       "name": "Delish Eatery",
       "description": "Place where one can have wonderful food",
       "cuisines": "Italian, Mexican",
-      "location_map_url": "image url",
-      "day_closed": "Sunday",
-      "hours_of_operation": "Mon–Thu 6:00 pm–12:00 am Fri, Sat 6:00 pm–1:00 am", 
-      "avg_meal_price": "$30 and under",
-      "parking_availability": "Yes",
-      "payment_option": " AMEX, Discover, Mastercard, Visa",
-      "dress_code": "Business Casual",
-      "executive_chef": "Megan Lisle",
-      "menu_url": "image url",
+      "locationMapUrl": "image url",
+      "dayClosed": "Sunday",
+      "hoursOfOperation": "Mon–Thu 6:00 pm–12:00 am Fri, Sat 6:00 pm–1:00 am", 
+      "avgMealPrice": "$30 and under",
+      "parkingAvailability": "Yes",
+      "paymentOption": " AMEX, Discover, Mastercard, Visa",
+      "dressCode": "Business Casual",
+      "executiveChef": "Megan Lisle",
+      "menuUrl": "image url",
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-19 20:39:36"
     }
@@ -503,7 +516,7 @@ Creates and returns a new restaurant.
     {
       "message": "Bad Request", // (or "Validation error" if generated by Sequelize),
       "errors": {
-        "restaurant_type": "Restaurant type is required",
+        "restaurantType": "Restaurant type is required",
         "address": "Street address is required",
         "city": "City is required",
         "state": "State is required",
@@ -513,13 +526,12 @@ Creates and returns a new restaurant.
         "name": "Name must be less than 50 characters",
         "description": "Description is required",
         "cuisines": "Cuisine is required",
-        "day_closed": "The day restaurant is closed is required",
-        "hours_of_operation": "Hours of operation are required",
-        "avg_meal_price": "Average meal price is required",
-        "parking_availability": "Parking availability is required",
-        "payment_option": "Payment option is required",
-        "dress_code": "Dress code is required",
-        "executive_chef": "Executive chef is required"
+        "hoursOfOperation": "Hours of operation are required",
+        "avgMealPrice": "Average meal price is required",
+        "parkingAvailability": "Parking availability is required",
+        "paymentOption": "Payment option is required",
+        "dressCode": "Dress code is required",
+        "executiveChef": "Executive chef is required"
       }
     }
     ```
@@ -540,7 +552,7 @@ Create and return a new image for a Restaurant specified by id.
     ```json
     {
       "restaurantId": 1,
-      "restaurant_url": "image url"
+      "restaurantUrl": "image url"
     }
     ```
 
@@ -553,8 +565,7 @@ Create and return a new image for a Restaurant specified by id.
     ```json
     {
       "id": 1,
-      "restaurantId": 1
-      "restaurant_url": "image url"
+      "restaurantUrl": "image url"
     }
     ```
 
